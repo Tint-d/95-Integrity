@@ -1,0 +1,13 @@
+# Add files here to ignore them from prettier formatting
+/dist
+/coverage
+/.nx/cache
+/.nx/workspace-data
+node_modules
+out-tsc
+*.tsbuildinfo
+
+# Language assets (avoid hash changes from formatting)
+services/application/src/assets/
+services/application/src/assets/vendor/*.js
+src/assets/vendor/*.js
